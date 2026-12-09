@@ -101,26 +101,32 @@
 - Appointment scheduling system
 - Modular OOP design
 
----
 
 ## 📊 GitHub Stats
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SagarKamble45&show_icons=true&theme=tokyonight&hide_border=true" alt="Sagar's GitHub Stats" />
+  <img
+    src="./profile/stats.svg"
+    alt="GitHub Stats"
+    height="180"
+    width="420"
+  />
+  &nbsp;&nbsp;&nbsp;
+  <img
+    src="./profile/top-langs.svg"
+    alt="Top Languages"
+    height="180"
+    width="420"
+  />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SagarKamble45&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
 
----
 
 ## 🤝 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sagar-kamble-844446246)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SagarKamble45)
 
----
+
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=SagarKamble45&color=blue&style=flat-square" alt="Profile Views" />

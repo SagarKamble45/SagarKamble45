@@ -1,12 +1,12 @@
 # Hi there, I'm Sagar Kamble 👋
 
-🎓 ENTC Engineer | 💼 Analyst @ Capgemini (DevOps) | ☕ Aspiring Java Full Stack Developer
+🎓 ENTC Engineer | 💼 Senior Analyst @ Capgemini (DevOps) | ☕ Aspiring Java Full Stack Developer
 
 ---
 
 ## 🚀 About Me
 
-- 💼 Currently working as an **Analyst at Capgemini** in the **DevOps domain**
+- 💼 Currently working as an **Senior Analyst at Capgemini** in the **DevOps domain**
 - 🎯 On a mission to transition into **Java Full Stack Development**
 - 🎓 Electronics & Telecommunication Engineer (ENTC)
 - 🌱 Currently leveling up in **Spring Boot**, **React**, and **Microservices**
@@ -15,8 +15,6 @@
 - 🔍 Hands-on with **Splunk** — SPL queries & dashboards
 - 💡 I enjoy building end-to-end systems that solve real-world problems
 - 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/sagar-kamble-844446246)
-
----
 
 ## 🛠️ Tech Stack
 
@@ -28,10 +26,21 @@
 
 **Full Stack (Learning & Building)**
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
+
+**Backend & APIs**
+
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
 **DevOps (Professional)**
 
@@ -44,20 +53,31 @@
 
 **Databases**
 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 
-**Certifications**
-
-![AWS Cloud Practitioner](https://img.shields.io/badge/AWS_Cloud_Practitioner-Certified-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![AWS SAA](https://img.shields.io/badge/AWS_Solutions_Architect-In_Progress-yellow?style=for-the-badge&logo=amazonaws&logoColor=white)
-![IBM Java Developer](https://img.shields.io/badge/IBM_Java_Developer-Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white)
-![Java Masterclass](https://img.shields.io/badge/Java_Programming_Masterclass-Udemy-A435F0?style=for-the-badge&logo=udemy&logoColor=white)
-![Spring Boot Udemy](https://img.shields.io/badge/Spring_5_with_Spring_Boot_2-Udemy-A435F0?style=for-the-badge&logo=udemy&logoColor=white)
-
----
 
 ## 📌 Featured Projects
+
+
+
+### 🛒 [Spring React E-Commerce Application](https://github.com/SagarKamble45/spring-react-ecommerce)
+
+> A full-stack **E-Commerce application** built using **Spring Boot, React, and PostgreSQL**, featuring Customer, Seller, and Admin modules with secure authentication and online payment integration.
+
+**Repositories:**
+- **Backend:** [Spring Boot E-Commerce](https://github.com/SagarKamble45/spring-react-ecommerce)
+- **Frontend:** [React E-Commerce](https://github.com/SagarKamble45/spring-boot-ecommerce-frontend)
+
+- Customer shopping, cart, wishlist, checkout & order tracking
+- Seller dashboard, product management & order fulfillment
+- Admin dashboard, customer, seller, category & order management
+- Stripe & Razorpay payment integration
+- JWT authentication & role-based authorization
+- Backend deployed on AWS Elastic Beanstalk with PostgreSQL on AWS RDS
+
+---
 
 ### 🚆 [Railway Ticket Booking System](https://github.com/SagarKamble45/Railway-Ticket-Booking-System-Java-Backend-Project)
 > A comprehensive **Java backend** application for managing railway ticket bookings, user authentication, and train scheduling with real-time seat availability tracking.
